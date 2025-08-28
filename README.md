@@ -11,3 +11,8 @@ This theme is derived from matte-black, built for teto.
     baguette: var(#bba171);
 }
 ```
+
+## Installation
+
+```bash
+omarchy-theme-install https://github.com/gocs/omarchy-teto-theme
